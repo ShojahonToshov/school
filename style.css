@@ -1,0 +1,463 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1440px;
+    margin: auto;
+}
+.navbar{
+    background: rgba(88, 85, 231, 1);
+
+}
+.nav_content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    height: 143px;
+}
+.navlist{
+    display: flex;
+    list-style: none;
+    color: white;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+text-wrap: nowrap;
+}
+.nav_content button{
+    width: 267.1428527832031px;
+    height: 50px;
+    margin-left: 77px;
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+border-radius: 5px;
+border: none;
+}
+.first1{
+    font-family: Gilroy;
+font-weight: 700;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom: 40px;
+}
+.second1{
+    font-family: Gilroy;
+font-weight: 400;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom: 50px;
+}
+.fir1{
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+width: 220px;
+height: 58px;
+color: white;
+background: rgba(99, 71, 235, 1);
+border-radius: 10px;
+border: none;
+}
+.secr1{
+        font-family: Gilroy;
+font-weight: 500;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+width: 220px;
+height: 58px;
+border-radius: 10px;
+border: 2px solid rgba(99, 71, 235, 1);
+}
+.hero_content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.heroleft{
+    margin-left: 54px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.heroright img{
+    width: 888px;
+    height: 648px;
+}
+.spbut{
+    display: flex;
+    gap: 40px;
+}
+.first1 span{
+    color: rgba(99, 71, 235, 1);
+}
+.oneright h1{
+    font-family: Gilroy;
+font-weight: 700;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom: 48px;
+}
+.oneright p{
+    font-family: Gilroy;
+font-weight: 400;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+max-width: 584px;
+}
+.sec1_contnet{
+    display: flex;
+    justify-content: center;
+    gap: 46px;
+    padding-top: 214px;
+    padding-bottom: 214px;
+}
+.twotop{
+    font-family: Gilroy;
+font-weight: 700;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+display: flex;
+justify-content: center;
+padding-top: 73px;
+padding-bottom: 92px;
+}
+.sec2{
+    background-color: rgba(99, 71, 235, 1);
+}
+.box{
+    
+    width: 350px;
+    height: 384px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.mm{font-family: Gilroy;
+font-weight: 700;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom: 20px;
+}
+.bb{
+    font-family: Gilroy;
+font-weight: 400;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+line-height: 1.1;
+
+}
+.box img{
+    
+    width: 225px;
+    height: 225px;
+    
+}
+.twobot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    padding-bottom: 75px;
+}
+.threetop{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 87px;
+}
+.shade{
+    font-family: Gilroy;
+font-weight: 700;
+font-size: 96px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(238, 238, 238, 1);
+margin-top: 146px;
+}
+.maj{
+    font-family: Gilroy;
+font-weight: 700;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-top: -33px;
+
+}
+.cardd{
+    width: 301px;
+    height: 530px;
+    background: rgba(88, 85, 231, 1);
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.cardd h1{
+    font-family: Gilroy;
+font-weight: 600;
+font-size: 30px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.cardd h2{
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.cardd p{
+    font-family: Gilroy;
+font-weight: 400;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.cardd button{
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+background-color: white;
+color: rgba(99, 71, 235, 1);
+width: 147px;
+height: 32px;
+border: none;
+border-radius: 5px;
+}
+.threebot{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 85px;
+    justify-content: center;
+}
+.fourbot{
+    width: 1100px;
+    height: 734px;
+    background: rgba(88, 85, 231, 1);
+    display: flex;
+    justify-self: center;
+    border-radius: 15px;
+}
+.fourleft h1{
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.fourleft{
+    color: white;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+.fourleft ul{
+    font-family: Gilroy;
+font-weight: 400;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-left: 53px;
+list-style: square;
+margin-top: 28px;
+gap: 20px;
+display: flex;
+flex-direction: column;
+}
+.fourlist li::marker {
+  color: rgba(162, 58, 193, 1);
+  font-size: 80px;
+
+}
+
+.fourlist span{
+    position: relative;
+  top: -15px;
+}
+.fourlist{
+    padding-bottom: 20px;
+}
+.fourright{
+    margin-left: 113px;
+    margin-top: 51px;
+}
+.fourright button{
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    font-family: Gilroy;
+font-weight: 300;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom: 25px;
+}
+.bir{
+    width: 400px;
+    height: 52px;
+    text-align: left;
+    padding-left: 15px;
+}
+.uch{
+    height: 262px;
+    width: 400px;
+    display: flex;
+    padding-top: 16px;
+    padding-left: 15px;
+}
+.turt{
+    width: 197px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: end;
+    margin-right: 50px;
+}
+.fourright h1{
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+margin-bottom: 28px;
+}
+.fourright p{
+    font-family: Gilroy;
+font-weight: 400;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+margin-bottom: 20px;
+}
+.fourright{
+    margin-top: 50px;
+}
+.sec4_content{
+    margin-bottom: 97px;
+}
+.footer{
+    background: rgba(88, 85, 231, 1);
+height: 166px;
+align-items: center;
+display: flex;
+
+}
+.f_content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color: white;
+    
+}
+
+.fcenter{
+    display: flex;
+    align-items: center;
+    gap: 37px;
+    font-family: Gilroy;
+font-weight: 500;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+justify-content: center;
+
+}
+.nnumbers{
+    font-family: Gilroy;
+font-weight: 400;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+display: flex;flex-direction: column;
+gap: 9px;
+}
+.fright{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+    margin-top: 25px;
+}
+.fright p{
+    font-family: Gilroy;
+font-weight: 600;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
